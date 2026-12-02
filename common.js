@@ -139,7 +139,7 @@ async function apiPost(data) {
 }
 
 // ==========================================
-// 結果描画（result.html / result_variant.html / result_revote.html 共通）
+// 結果描画（result.html）
 // 描画先は id="ranking-list" の要素
 // is_supporter_request === true の候補のみ ⭐ を付与（フィールド不在＝従来表示のまま）
 // ==========================================
@@ -213,7 +213,7 @@ function renderSchedule(container, schedule) {
 }
 
 // ==========================================
-// 結果反映の次回更新時刻描画（result.html / result_variant.html 共通）
+// 結果反映の次回更新時刻描画（result.html）
 // el          : 描画先要素
 // resultUpdate: { realtime: boolean, next_hour: number|null }
 // リアルタイム時は「随時更新」、それ以外は「〇時に更新されます」（〇時 表記・0:00 形式は使わない）
@@ -236,8 +236,8 @@ function renderResultUpdate(el, resultUpdate) {
 }
 
 // ==========================================
-// 一括抽選結果（bundle）描画（全画面共通）
-// vote_support.html / vote_variant.html / vote_revote.html 共通
+// 一括抽選結果（bundle）描画
+// vote_support.html で使用
 // listEl   : ドロー一覧の描画先（.draw-list を付与した要素）
 // totalEl  : 合計票数の描画先（数値を innerText で表示する要素）
 // bundle   : { draw_results: [{index, rank, weight}], total_weight }
