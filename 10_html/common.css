@@ -299,7 +299,7 @@ input, select, textarea {
 
 /* ==========================================
    一括抽選結果（bundle）一覧
-   vote_support / vote_variant / vote_revote 共通
+   vote_support で使用
    ========================================== */
 .draw-list {
   margin: 15px auto;
